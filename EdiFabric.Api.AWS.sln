@@ -5,6 +5,8 @@ VisualStudioVersion = 18.8.12023.21 stable
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "EdiFabric.Api.AWS", "EdiFabric.Api.AWS\EdiFabric.Api.AWS.csproj", "{1692ABCF-A3EB-4984-86E9-976C6BDEC32F}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EdiFabric.Api.AWS.DotNet", "EdiFabric.Api.AWS.DotNet\EdiFabric.Api.AWS.DotNet.csproj", "{6B1EB72D-9BE2-4FD3-8056-C957B8F398C1}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -15,6 +17,10 @@ Global
 		{1692ABCF-A3EB-4984-86E9-976C6BDEC32F}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{1692ABCF-A3EB-4984-86E9-976C6BDEC32F}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{1692ABCF-A3EB-4984-86E9-976C6BDEC32F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{6B1EB72D-9BE2-4FD3-8056-C957B8F398C1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6B1EB72D-9BE2-4FD3-8056-C957B8F398C1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6B1EB72D-9BE2-4FD3-8056-C957B8F398C1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6B1EB72D-9BE2-4FD3-8056-C957B8F398C1}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE

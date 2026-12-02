@@ -1,0 +1,39 @@
+{
+  "AWSTemplateFormatVersion": "2010-09-09",
+  "Transform": "AWS::Serverless-2016-10-31",
+  "Description": "AWS Serverless API with the EdiNation InHouse operations, read, write, validate and acknowledge, for X12, HIPAA, EDIFACT, HL7, NCPDP and VDA, using ediFabric .NET.",
+  "Resources": {
+    "Edi": {
+      "Type": "AWS::Serverless::Function",
+      "Properties": {
+        "Handler": "EdiFabric.Api.AWS.DotNet::EdiFunctions::HandleAsync",
+        "Runtime": "dotnet10",
+        "CodeUri": "",
+        "Description": "Function for POST /{standard}/{operation}: read, write, validate and ack",
+        "MemorySize": 1024,
+        "Timeout": 30,
+        "Role": null,
+        "Policies": [
+          "AWSLambdaBasicExecutionRole"
+        ],
+        "Events": {
+          "ProxyResource": {
+            "Type": "Api",
+            "Properties": {
+              "Path": "/{standard}/{operation}",
+              "Method": "POST"
+            }
+          }
+        }
+      }
+    }
+  },
+  "Outputs": {
+    "ApiURL": {
+      "Description": "API endpoint URL for Prod environment",
+      "Value": {
+        "Fn::Sub": "https://${ServerlessRestApi}.execute-api.${AWS::Region}.amazonaws.com/Prod/"
+      }
+    }
+  }
+}
